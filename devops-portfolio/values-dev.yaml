@@ -1,0 +1,15 @@
+global:
+  environment: development
+
+backend:
+  replicas: 1
+  env:
+    APP_ENV: development
+  autoscaling:
+    enabled: false
+
+frontend:
+  replicas: 1
+
+ingress:
+  host: devops-portfolio-dev.local

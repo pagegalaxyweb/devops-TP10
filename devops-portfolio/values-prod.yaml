@@ -1,0 +1,18 @@
+global:
+  environment: production
+
+backend:
+  replicas: 2
+  env:
+    APP_ENV: production
+  autoscaling:
+    enabled: true
+    minReplicas: 2
+    maxReplicas: 4
+    targetCPUUtilizationPercentage: 65
+
+frontend:
+  replicas: 2
+
+ingress:
+  host: devops-portfolio.local
